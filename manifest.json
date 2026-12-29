@@ -1,0 +1,27 @@
+{
+  "manifest_version": "0.4",
+  "name": "fabloud-mcp",
+  "display_name": "Fabloud",
+  "version": "0.1.0",
+  "description": "Turn authorized text into full-cast audiobooks with chapter quotes and spending caps.",
+  "author": {"name": "Fabloud", "url": "https://fabloud.com"},
+  "homepage": "https://fabloud.com/documentation/mcp/setup",
+  "server": {
+    "type": "uv",
+    "entry_point": "fabloud_mcp.py",
+    "mcp_config": {
+      "command": "uv",
+      "args": ["run", "--directory", "${__dirname}", "fabloud_mcp.py"],
+      "env": {"FABLOUD_API_KEY": "${user_config.api_key}"}
+    }
+  },
+  "user_config": {
+    "api_key": {
+      "type": "string",
+      "title": "Fabloud API key",
+      "description": "Create a personal API key at https://fabloud.com/account",
+      "required": true,
+      "sensitive": true
+    }
+  }
+}

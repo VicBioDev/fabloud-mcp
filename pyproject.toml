@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fabloud-mcp"
+version = "0.1.0"
+description = "Create full-cast audiobooks with chapter quotes and spending limits using Fabloud."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.12,<2", "httpx>=0.28,<1"]
+
+[project.urls]
+Homepage = "https://fabloud.com"
+Documentation = "https://fabloud.com/documentation/mcp/setup"
+
+[project.scripts]
+fabloud-mcp = "fabloud_mcp:main"
+
+[tool.setuptools]
+py-modules = ["fabloud_mcp"]

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.fabloud/fabloud",
+  "title": "Fabloud",
+  "description": "Turn authorized text into full-cast AI audiobooks with chapter quotes and spending caps.",
+  "version": "0.1.0",
+  "websiteUrl": "https://fabloud.com",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/VicBioDev/fabloud-mcp/releases/download/v0.1.0/fabloud.mcpb",
+      "fileSha256": "d15f2416ce72c825d5daeb5e102a98ae706b04dd288868cd6ae5d8762968d432",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "FABLOUD_API_KEY",
+          "description": "Personal API key from https://fabloud.com/account",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/VicBioDev/fabloud-mcp",
+    "source": "github"
+  }
+}
